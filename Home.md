@@ -167,6 +167,10 @@ Below are the Comparison of RDD and Dataframe
 ### Conclusion:
 DataFrame and Apache Spark Sql are better the RDD for doing Query Analysis.
 
+### References:
+https://data-flair.training/blogs/spark-rdd-operations-transformations-actions/ https://datascienceplus.com/dataframes-vs-rdds-in-spark-part-1/
+https://medium.com/@joydeepubuntu/create-dataframes-in-spark-using-scala-6a3 3dd4bf15e
+
 
 
 
