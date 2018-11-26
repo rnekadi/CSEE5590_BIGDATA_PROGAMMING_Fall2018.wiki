@@ -37,7 +37,21 @@ In second step we created the Graph Station using the vertices and Edges from da
 ![](https://github.com/rnekadi/CSEE5590_BIGDATA_PROGAMMING_Fall2018/blob/master/ICP13/data/IMG2.png)  
 
 In Third step we get the Traingle Count, Shoertest Path,Page Rank and Save the Vertices and Edges to text file.
-![](https://github.com/rnekadi/CSEE5590_BIGDATA_PROGAMMING_Fall2018/blob/master/ICP13/data/IMG3.png)
+![](https://github.com/rnekadi/CSEE5590_BIGDATA_PROGAMMING_Fall2018/blob/master/ICP13/data/IMG3.png) . 
+
+After we run the program below are the Outputs
+
+Triangle Count . 
+![](https://github.com/rnekadi/CSEE5590_BIGDATA_PROGAMMING_Fall2018/blob/master/ICP13/data/TriangleCount.png)
+
+Shortest Path . 
+
+![](https://github.com/rnekadi/CSEE5590_BIGDATA_PROGAMMING_Fall2018/blob/master/ICP13/data/ShotestPath.png)
+
+PageRank
+https://github.com/rnekadi/CSEE5590_BIGDATA_PROGAMMING_Fall2018/blob/master/ICP13/data/PageRank.png
+
+
 
 
 
