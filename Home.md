@@ -70,7 +70,25 @@ various queries to see difference in result.
 
 
 ### Datasets:
-https://github.com/rnekadi/CSEE5590_BIGDATA_PROGAMMING_Fall2018/blob/master/Lab 3/data/WorldCups.csv
+https://github.com/rnekadi/CSEE5590_BIGDATA_PROGAMMING_Fall2018/blob/master/Lab 3/data/WorldCups.csv . 
+
+### Workflow:
+We have chosen Fifa World Cup dataset and are using all 3 Fifa datasets given in the Kaggle repository. 
+
+a) Importing the dataset and creation of dataframe . 
+![](https://github.com/rnekadi/CSEE5590_BIGDATA_PROGAMMING_Fall2018/blob/master/Lab3/Documentation/DataframeCreation.png) . 
+
+
+Printing the Schema for three datasets and Structure type.  
+![](https://github.com/rnekadi/CSEE5590_BIGDATA_PROGAMMING_Fall2018/blob/master/Lab3/Documentation/df_printSchema.png) . 
+
+b) Creating the tempView on Apache Spark using the above dataframes.   
+![](https://github.com/rnekadi/CSEE5590_BIGDATA_PROGAMMING_Fall2018/blob/master/Lab3/Documentation/Tempview.png) . 
+
+c) Performing 10 Apache Sql Queries on view . 
+Query: ​ ​val ​​wcAtd = spark.sql(​"select Attendance,Year from WorldCup Order By Year"​​) wcAtd.show()
+![](https://github.com/rnekadi/CSEE5590_BIGDATA_PROGAMMING_Fall2018/blob/master/Lab3/Documentation/Qry_1_1.png) . 
+
 
 
 
