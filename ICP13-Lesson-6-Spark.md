@@ -24,7 +24,13 @@ In Lesson 6 Spark programming we will be practice GraphX Algorithm.
 We will be using the GraphFrame Libraries and we will be suing the trips and station datasets.  
 
 ### Datasets:  
-  
+  https://github.com/rnekadi/CSEE5590_BIGDATA_PROGAMMING_Fall2018/tree/master/ICP13/data
+
+### Workflow:  
+First, imported all the Apache Spark and GraphFrame libraries.The we have loaded the trip and station datasets . 
+We created the trip and station dataframe.
+
+
  
 
 
