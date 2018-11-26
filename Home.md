@@ -39,6 +39,40 @@ https://github.com/rnekadi/CSEE5590_BIGDATA_PROGAMMING_Fall2018/blob/master/Lab 
 ### Workflow:
 Here the friendMapper Function that perform mapping.   
 
+![](https://github.com/rnekadi/CSEE5590_BIGDATA_PROGAMMING_Fall2018/blob/master/Lab3/Documentation/FriendMapper.png)
+
+Here is the friendReducer Function that perform reducing.
+
+![](https://github.com/rnekadi/CSEE5590_BIGDATA_PROGAMMING_Fall2018/blob/master/Lab3/Documentation/FriendReducer.png)
+
+Both the function called in Spark flatmap, reducebykey along with filter and sortby transformations.  
+
+Finally, at last we are saving our result using Coalesce Action transformation in text file.  
+
+### Evaluation:
+Apache Sparks requires very less number of line as compare to traditional Map Reduce program and is very fast due to its framework.  
+
+### Conclusion:
+Spark is faster and better than traditional Map Reduce program.  
+ 
+
+### Objective:   
+The goal of this part is to use Spark RDD, DataFrames and Spark Sql concepts.   
+
+### Approaches:
+To work on this problem we will take FIFA World Cup dataset and perform various step as mentioned below.
+1. We will create the Data Frame from all 3 datasets for our analysis.
+2. Using the all 3 dataframes we will be creating 3 temporary view on which we will be
+running Spark Sql.
+3. Then we will perform 10 Apache Spark Sql operation and get the meaningful results.
+4. For the last part we will creating the RDDs ,Dataframes and Apache Spark Sql perform
+various queries to see difference in result.
+
+
+### Datasets:
+https://github.com/rnekadi/CSEE5590_BIGDATA_PROGAMMING_Fall2018/blob/master/Lab 3/data/WorldCups.csv
+
+
 
 
 
