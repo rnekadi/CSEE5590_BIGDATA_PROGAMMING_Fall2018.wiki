@@ -50,7 +50,11 @@ Shortest Path .
 ![](https://github.com/rnekadi/CSEE5590_BIGDATA_PROGAMMING_Fall2018/blob/master/ICP13/data/ShotestPath.png)
 
 PageRank
-![](https://github.com/rnekadi/CSEE5590_BIGDATA_PROGAMMING_Fall2018/blob/master/ICP13/data/PageRank.png)
+![](https://github.com/rnekadi/CSEE5590_BIGDATA_PROGAMMING_Fall2018/blob/master/ICP13/data/PageRank.png) . 
+
+### Conclusion:  
+The GraphFrame are very efficient and  Fast in finding Triangle Count , PageRank and ShortestPath
+
 
 
 
