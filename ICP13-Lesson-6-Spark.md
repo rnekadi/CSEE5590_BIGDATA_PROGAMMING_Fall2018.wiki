@@ -41,7 +41,8 @@ In Third step we get the Traingle Count, Shoertest Path,Page Rank and Save the V
 
 After we run the program below are the Outputs
 
-Triangle Count . 
+Triangle Count   
+
 ![](https://github.com/rnekadi/CSEE5590_BIGDATA_PROGAMMING_Fall2018/blob/master/ICP13/data/TriangleCount.png)
 
 Shortest Path . 
