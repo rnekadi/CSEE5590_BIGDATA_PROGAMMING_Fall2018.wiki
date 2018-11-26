@@ -34,5 +34,11 @@ We will have map and reducer phase in our program to find the final Common frien
 Reducer Function use group by key . 
 
 ### Datasets:
-https://github.com/rnekadi/CSEE5590_BIGDATA_PROGAMMING_Fall2018/blob/master/Lab 3/data/facebook_combined.txt
+https://github.com/rnekadi/CSEE5590_BIGDATA_PROGAMMING_Fall2018/blob/master/Lab 3/data/facebook_combined.txt . 
+
+### Workflow:
+Here the friendMapper Function that perform mapping.   
+
+
+
 
