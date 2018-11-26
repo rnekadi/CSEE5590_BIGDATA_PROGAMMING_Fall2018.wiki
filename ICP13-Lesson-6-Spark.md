@@ -49,7 +49,7 @@ Shortest Path .
 ![](https://github.com/rnekadi/CSEE5590_BIGDATA_PROGAMMING_Fall2018/blob/master/ICP13/data/ShotestPath.png)
 
 PageRank
-https://github.com/rnekadi/CSEE5590_BIGDATA_PROGAMMING_Fall2018/blob/master/ICP13/data/PageRank.png
+![](https://github.com/rnekadi/CSEE5590_BIGDATA_PROGAMMING_Fall2018/blob/master/ICP13/data/PageRank.png)
 
 
 
