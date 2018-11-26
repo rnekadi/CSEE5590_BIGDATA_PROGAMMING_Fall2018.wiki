@@ -31,4 +31,8 @@ Here 0 have friends 1 3 4 5 and 1 have friend 0 2 4 so the output of this progra
    
 We will have map and reducer phase in our program to find the final Common friends. Map function take input as 0 1 3 4 5 and generate pair of friend list by key and output along entire friend list.     
 
-Reducer Function use group by key
+Reducer Function use group by key . 
+
+### Datasets:
+https://github.com/rnekadi/CSEE5590_BIGDATA_PROGAMMING_Fall2018/blob/master/Lab 3/data/facebook_combined.txt
+
