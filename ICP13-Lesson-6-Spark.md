@@ -28,7 +28,17 @@ We will be using the GraphFrame Libraries and we will be suing the trips and sta
 
 ### Workflow:  
 First, imported all the Apache Spark and GraphFrame libraries.The we have loaded the trip and station datasets . 
-We created the trip and station dataframe.
+We created the trip and station dataframe.  
+
+![](https://github.com/rnekadi/CSEE5590_BIGDATA_PROGAMMING_Fall2018/blob/master/ICP13/data/IMG1.png) . 
+
+In second step we created the Graph Station using the vertices and Edges from datasets as shown below.  
+
+![](https://github.com/rnekadi/CSEE5590_BIGDATA_PROGAMMING_Fall2018/blob/master/ICP13/data/IMG2.png)  
+
+In Third step we get the Traingle Count, Shoertest Path,Page Rank and Save the Vertices and Edges to text file.
+![](https://github.com/rnekadi/CSEE5590_BIGDATA_PROGAMMING_Fall2018/blob/master/ICP13/data/IMG3.png)
+
 
 
  
