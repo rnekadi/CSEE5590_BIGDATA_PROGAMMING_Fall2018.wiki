@@ -90,6 +90,83 @@ Query: ​ ​val ​​wcAtd = spark.sql(​"select Attendance,Year from WorldC
 ![](https://github.com/rnekadi/CSEE5590_BIGDATA_PROGAMMING_Fall2018/blob/master/Lab3/Documentation/Qry_1_1.png) . 
 
 
+Find the goals by years using WorldCup view
+​val ​​wcgoal = spark.sql(​"select GoalsScored,Year from WorldCup Order By Year"​​)
+wcgoal.show()
+![](https://github.com/rnekadi/CSEE5590_BIGDATA_PROGAMMING_Fall2018/blob/master/Lab3/Documentation/Qry_1_2.png) . 
+
+Find cities that hosted highest WorldCup matches
+Query: ​val ​​cityCount = spark.sql(​"select Count(City),City from wcMatches GroupBy City"​​)
+cityCount.show() . 
+![](https://github.com/rnekadi/CSEE5590_BIGDATA_PROGAMMING_Fall2018/blob/master/Lab3/Documentation/Qry_1_3.png) . 
+
+Teams with the most World Cup final victories on WorldCup view . 
+Query: ​val ​​CountryWin = spark.sql(​"select Count(Winner),Winner from WorldCup Group By Winner"​​)
+CountryWin.show() . 
+![](https://github.com/rnekadi/CSEE5590_BIGDATA_PROGAMMING_Fall2018/blob/master/Lab3/Documentation/Qry_1_4.png) . 
+
+Display all Stage Final Matches
+​ Query: ​ ​val ​​FinalDF = spark.sql(​"select * from wcMatches where Stage='Final'"​​) FinalDF.show() . 
+![](https://github.com/rnekadi/CSEE5590_BIGDATA_PROGAMMING_Fall2018/blob/master/Lab3/Documentation/Qry_1_5.png) . 
+
+6. Number of matches in year 2014 . 
+Query: year=2014"​​)
+​val ​​match2014 = spark.sql(​"select count(*) from wcMatches where match2014.show() . 
+![](https://github.com/rnekadi/CSEE5590_BIGDATA_PROGAMMING_Fall2018/blob/master/Lab3/Documentation/Qry_1_6.png) . 
+
+Country which hosted WorldCup highest number of times Query: ​ ​val ​​CountHost = spark.sql(​"select Count(Country),Country from
+WorldCup Group by Country"​​) CountHost.show()
+![](https://github.com/rnekadi/CSEE5590_BIGDATA_PROGAMMING_Fall2018/blob/master/Lab3/Documentation/Qry_1_7.png) . 
+
+Stadium with highest number of Matches . 
+Query: ​ ​val ​​StadmatchCount = spark.sql(​"select Count(Stadium),Stadium from wcMatches Group By Stadium"​​) . 
+![](https://github.com/rnekadi/CSEE5590_BIGDATA_PROGAMMING_Fall2018/blob/master/Lab3/Documentation/Qry_1_8.png) 
+
+Home Team Goals count and Home Team Names by Years
+​val ​​homeGoals = spark.sql(​"select HomeTeamName,Count(HomeTeamGoals),Year from wcMatches Group By Year,HomeTeamName"​​)
+homeGoals.show() . 
+![](https://github.com/rnekadi/CSEE5590_BIGDATA_PROGAMMING_Fall2018/blob/master/Lab3/Documentation/Qry_1_9.png) . 
+
+Away Team Goals count by Years
+Query: ​val ​​awayTeamGoals = spark.sql(​"select AwayTeamName,Count(AwayTeamGoals),Year from wcMatches Group By Year,AwayTeamName"​​)
+awayTeamGoals.show() . 
+![](https://github.com/rnekadi/CSEE5590_BIGDATA_PROGAMMING_Fall2018/blob/master/Lab3/Documentation/Qry_1_10.png) . 
+
+Perform 5 queries in Spark’s RDD and Spark DataFrames .     
+We have first created RDD as follows . 
+
+
+1. Find Highest Number of Goals   
+![](https://github.com/rnekadi/CSEE5590_BIGDATA_PROGAMMING_Fall2018/blob/master/Lab3/Documentation/Qry_2_1.png)  
+
+2 Retrieve all the hosting countries who are winning countries along with the year.
+![](https://github.com/rnekadi/CSEE5590_BIGDATA_PROGAMMING_Fall2018/blob/master/Lab3/Documentation/Qry_2_2.png) . 
+
+3. Details of years ending with zero . 
+![](https://github.com/rnekadi/CSEE5590_BIGDATA_PROGAMMING_Fall2018/blob/master/Lab3/Documentation/Qry_3_3.png) . 
+
+4. Retrieve all the details of the World Cup match organised in 2014 . 
+![](https://github.com/rnekadi/CSEE5590_BIGDATA_PROGAMMING_Fall2018/blob/master/Lab3/Documentation/QrY_2_4.png) . 
+
+5. Maximum Matches Played
+![](https://github.com/rnekadi/CSEE5590_BIGDATA_PROGAMMING_Fall2018/blob/master/Lab3/Documentation/QrY_2_5.png) . 
+
+### Evaluation:
+We can see from the execution of above queries that Dataframe and Apache Spark Sql provides better performance and faster query results compared to RDD.
+Below are the Comparison of RDD and Dataframe
+1. Optimization :​​ RDD doesn’t provide built in optimization while Dataframe does using Catalyst optimizer.  
+
+2. Garbage Collection : ​​There is overhead of garbage Collection associated with RDD, Dataframe avoid same while object creation phase.  
+
+3. Type Safety : ​​RDD provide Compile type Dataframe provide Runtime Safety.   
+ 
+4. Aggregation : ​​Slower in RDD while faster in Dataframe .  
+
+5. Interopertability :​​ RDD get converted to Data Frames while Dataframe can not be converted to RDD.  
+
+### Conclusion:
+DataFrame and Apache Spark Sql are better the RDD for doing Query Analysis.
+
 
 
 
