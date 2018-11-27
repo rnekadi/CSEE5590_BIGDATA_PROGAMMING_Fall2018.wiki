@@ -5,7 +5,10 @@
 
 ### GitHub Link:  
 
-https://github.com/rnekadi/CSEE5590_BIGDATA_PROGAMMING_Fall2018/wiki/ICP13-Lesson-6-Spark
+https://github.com/rnekadi/CSEE5590_BIGDATA_PROGAMMING_Fall2018/wiki/ICP13-Lesson-6-Spark . 
+
+### Video Link:  
+
 
 ### Introduction:  
 In Lesson 6 Spark programming we will be practice GraphX Algorithm.  
