@@ -103,6 +103,9 @@ The output of all 3 algorithm  given below.
 ### Conclusion:
 Based on the accuracy, for the columns chosen, Decision Tree has the highest accuracy of 95 % and the lowest error of 5%. Also the confusion matrix is plotted for all the 3 classifications and is shown in the above output images
  
+### References:  
+
+https://www.programcreek.com/scala/org.apache.spark.streaming.twitter.TwitterUtils
 
 
 
