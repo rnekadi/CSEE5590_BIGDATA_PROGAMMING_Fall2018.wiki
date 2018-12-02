@@ -49,6 +49,13 @@ Spark Streaming easily handles the streaming of Twitter data and pushing down th
 
 ### Conclusion:  
 Spark Streaming handles Twitter data very swiftly.
+
+### Objective:  
+a.Use the following Classification Algorithms: Naïve Bayes, Decision Tree and Random Forest for the same attribute classification . 
+b.Report the Confusion matrix, Accuracy based on FMeasure, Precision & Recall for all the algorithms
+
+### Approaches:  
+
  
 
 
