@@ -27,7 +27,33 @@ We will use the Spark Streaming to connect with Twitter.
 
 We need to get the consumer token, access token from twitter.
 
-Spark Streaming creates the streams of data and pass it to downstream. Then we will use map and reduce by transformation, action to perform word count.
+Spark Streaming creates the streams of data and pass it to downstream. Then we will use map and reduce by transformation, action to perform word count.  
+
+### Dataset:  
+Not applicable as we are consuming data directly from twitter.
+
+### Workflow:  
+First, of all we will create the Spark Config and Context variable and then we will pass our consumerKey, consumerSecret, accessToken, accessTokenSecret through arguments as shown below.
+
+![](https://github.com/rnekadi/CSEE5590_BIGDATA_PROGAMMING_Fall2018/blob/master/Lab4/documents/TweetConf.png)
+
+Then will create the stream of data from TwitterUtil on which apply map and reducebyKey as shown below.  
+
+![](https://github.com/rnekadi/CSEE5590_BIGDATA_PROGAMMING_Fall2018/blob/master/Lab4/documents/Twitter%20map.png)
+
+### Evaluation:  
+Spark Streaming easily handles the streaming of Twitter data and pushing down the further down to count the word in very less time.
+
+![](https://github.com/rnekadi/CSEE5590_BIGDATA_PROGAMMING_Fall2018/blob/master/Lab4/documents/Tweetresult.png)
+
+
+### Conclusion:  
+Spark Streaming handles Twitter data very swiftly.
+ 
+
+
+
+ 
  
  
 
