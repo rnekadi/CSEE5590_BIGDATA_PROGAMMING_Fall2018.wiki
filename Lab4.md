@@ -56,13 +56,52 @@ a.Use the following Classification Algorithms: Naïve Bayes, Decision Tree and R
 b.Report the Confusion matrix, Accuracy based on FMeasure, Precision & Recall for all the algorithms
 
 ### Approaches:  
+We will read the Absenteeism dataset and convert the string column into float type. The Classification is performed on columns "Month of Absence", "Day of the week", "Height", "Travel expenses", "Distance" ,"Body Mass Index".   
 
+### Workflow:  
+
+The original dataset will be split into train and test in ratio of 70% and 30%. Finally we evaluated the model and 
+prediction on test data. Then we calculated confusion matrix using the above columns and find the precision and recall values.  
+
+### 1.Naive Bayes
+
+![](https://github.com/rnekadi/CSEE5590_BIGDATA_PROGAMMING_Fall2018/blob/master/Lab4/documents/NaiveBayes.png)
+
+### 2. Random Forest . 
  
 
+![](https://github.com/rnekadi/CSEE5590_BIGDATA_PROGAMMING_Fall2018/blob/master/Lab4/documents/RandomFOrest.png)
+
+### 3. Decision Tree .  
+
+https://github.com/rnekadi/CSEE5590_BIGDATA_PROGAMMING_Fall2018/blob/master/Lab4/documents/DecisionTree.png
 
 
+
+
+### Data set and Parameter:  
+DataSet Can be Found at https://archive.ics.uci.edu/ml/datasets/Absenteeism+at+work . 
+
+### Evaluation . 
+Accuracy and Error Calculated using the 3 different Classifier and picked the best possible algorithm.  
+
+### Output:
+The output of all 3 algorithm  given below.  
+
+### Naive Bayes
+
+![](https://github.com/rnekadi/CSEE5590_BIGDATA_PROGAMMING_Fall2018/blob/master/Lab4/documents/NaiveBayesRes.png)
+
+### Decision Tree 
+
+![](https://github.com/rnekadi/CSEE5590_BIGDATA_PROGAMMING_Fall2018/blob/master/Lab4/documents/DecisionTreeRes.png)
+
+### Random Forest
  
- 
+![](https://github.com/rnekadi/CSEE5590_BIGDATA_PROGAMMING_Fall2018/blob/master/Lab4/documents/RandomForestres.png)
+
+### Conclusion:
+Based on the accuracy, for the columns chosen, Decision Tree has the highest accuracy of 95 % and the lowest error of 5%. Also the confusion matrix is plotted for all the 3 classifications and is shown in the above output images
  
 
 
