@@ -74,7 +74,7 @@ prediction on test data. Then we calculated confusion matrix using the above col
 
 ### 3. Decision Tree .  
 
-https://github.com/rnekadi/CSEE5590_BIGDATA_PROGAMMING_Fall2018/blob/master/Lab4/documents/DecisionTree.png
+![](https://github.com/rnekadi/CSEE5590_BIGDATA_PROGAMMING_Fall2018/blob/master/Lab4/documents/DecisionTree.png)
 
 
 
