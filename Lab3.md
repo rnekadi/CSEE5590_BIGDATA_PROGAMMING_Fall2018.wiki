@@ -16,6 +16,11 @@ https://github.com/sushmamanne/CSEE5590_BIGDATA_PROGRAMMING_FALL2018 .
 ### Video Link:
 https://youtu.be/zLlH6hD7B7c . 
 
+### Contribution:   
+Raju Nekadi : Question 1  50%
+Sushma Manne : Question 2 50% . 
+
+
 ### Introduction:
 In Lab3, we will be using Apache Spark, Data frames and Spark SQL examples on various datasets.  
    
