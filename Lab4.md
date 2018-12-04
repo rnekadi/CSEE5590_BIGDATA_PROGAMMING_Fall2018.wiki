@@ -13,6 +13,7 @@ https://github.com/rnekadi/CSEE5590_BIGDATA_PROGAMMING_Fall2018/tree/master/Lab4
 
 ### Video Link 
 
+https://youtu.be/HsXkKkyaiNw
 
 ### Contribution:
 
