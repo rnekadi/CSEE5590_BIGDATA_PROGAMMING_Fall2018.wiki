@@ -13,6 +13,13 @@ https://github.com/rnekadi/CSEE5590_BIGDATA_PROGAMMING_Fall2018/tree/master/Lab4
 
 ### Video Link 
 
+
+### Contribution:
+
+Raju Nekadi : Question 2 50%
+
+Sushma Manne : Question 1 50% .
+
 ### Introduction: 
 
 In Lab4, We will the Word Count on  Twitter Data on real time and machine learning algorithm on Absenteeism dataset. 
