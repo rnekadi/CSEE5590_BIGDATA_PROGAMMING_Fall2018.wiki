@@ -16,9 +16,9 @@ https://github.com/rnekadi/CSEE5590_BIGDATA_PROGAMMING_Fall2018/tree/master/Lab4
 
 ### Contribution:
 
-Raju Nekadi : Question 2 50%
+Raju Nekadi : Question 1 50%
 
-Sushma Manne : Question 1 50% .
+Sushma Manne : Question 2 50% .
 
 ### Introduction: 
 
