@@ -63,12 +63,13 @@ a.Use the following Classification Algorithms: Naïve Bayes, Decision Tree and R
 b.Report the Confusion matrix, Accuracy based on FMeasure, Precision & Recall for all the algorithms
 
 ### Approaches:  
-We will read the Absenteeism dataset and convert the string column into float type. The Classification is performed on columns "Month of Absence", "Day of the week", "Height", "Travel expenses", "Distance" ,"Body Mass Index".   
+We have used the Absenteeism dataset  and performed the Assembler libraries to extract the feature for our models.
+Then we have deduced the label for output target and tied to assembler features.
+ 
 
 ### Workflow:  
 
-The original dataset will be split into train and test in ratio of 70% and 30%. Finally we evaluated the model and 
-prediction on test data. Then we calculated confusion matrix using the above columns and find the precision and recall values.  
+We have split the dataset into 70% and 30% ratio. Finally we evaluated the model and prediction on test data. Then we calculated confusion matrix using the above columns and find the precision and recall values.  
 
 ### 1.Naive Bayes
 
