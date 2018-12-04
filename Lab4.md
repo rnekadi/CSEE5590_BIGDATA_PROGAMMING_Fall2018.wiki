@@ -108,7 +108,7 @@ The output of all 3 algorithm  given below.
 ![](https://github.com/rnekadi/CSEE5590_BIGDATA_PROGAMMING_Fall2018/blob/master/Lab4/documents/RandomForestres.png)
 
 ### Conclusion:
-Based on the accuracy, for the columns chosen, Decision Tree has the highest accuracy of 95 % and the lowest error of 5%. Also the confusion matrix is plotted for all the 3 classifications and is shown in the above output images
+As per Accuracy parameter Decision Tree has the highest accuracy of 98 % and the lowest error of 2%. Also the confusion matrix is plotted for all the 3 classifications and is shown in the above output images
  
 ### References:  
 
